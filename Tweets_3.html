@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roaring Lion - Highlights from American Officials' Social Media</title>
+
+  <style>
+    :root{
+      --bg: #0b1220;
+      --panel: rgba(255,255,255,0.06);
+      --text: rgba(255,255,255,0.92);
+      --muted: rgba(255,255,255,0.62);
+      --accent: #eab308; /* Lion Gold */
+      --border: rgba(255,255,255,0.12);
+      --radius: 18px;
+      --maxw: 1400px;
+    }
+
+    * { box-sizing: border-box; }
+    body{
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top right, rgba(234, 179, 8, 0.08), transparent), var(--bg);
+      background-attachment: fixed;
+    }
+
+    .wrap{ max-width: var(--maxw); margin: 0 auto; padding: 40px 20px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 30px; }
+    .title { font-size: 32px; color: var(--accent); margin: 0; text-transform: uppercase; letter-spacing: 1px; font-weight: 800; }
+    .subtitle { color: var(--muted); margin-top: 8px; font-size: 15px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--panel);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      height: 700px;
+    }
+
+    .card-head {
+      padding: 16px;
+      background: rgba(255,255,255,0.03);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .who h2 { margin: 0; font-size: 18px; color: #fff; }
+    .role { margin: 4px 0 12px; font-size: 13px; color: var(--muted); font-weight: 500; height: 1.2em; }
+
+    .handles { display: flex; gap: 8px; flex-wrap: wrap; }
+    .handle-link {
+      font-size: 11px;
+      padding: 4px 10px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      text-decoration: none;
+      color: var(--text);
+      transition: 0.2s;
+    }
+    .handle-link:hover { background: var(--accent); color: #000; border-color: var(--accent); }
+    .truth-btn { border-color: #1976d2; color: #1976d2; font-weight: bold; }
+
+    .feed-container {
+      flex-grow: 1;
+      overflow-y: auto;
+      background: rgba(0,0,0,0.2);
+      padding: 5px;
+    }
+
+    /* Custom Scrollbar */
+    .feed-container::-webkit-scrollbar { width: 6px; }
+    .feed-container::-webkit-scrollbar-thumb { background: var(--border); border-radius: 10px; }
+
+    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <h1 class="title">🦁 Roaring Lion</h1>
+    <p class="subtitle">Highlights from American Officials' Social Media</p>
+  </header>
+
+  <main class="grid">
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Donald J. Trump</h2><p class="role">President of the United States</p></div>
+        <div class="handles">
+          <a class="handle-link" href="https://x.com/POTUS">@POTUS</a>
+          <a class="handle-link" href="https://x.com/realDonaldTrump">@realDonaldTrump</a>
+          <a class="handle-link truth-btn" href="https://truthsocial.com/@realDonaldTrump" target="_blank">TruthSocial</a>
+        </div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/POTUS"></a>
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/realDonaldTrump"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>JD Vance</h2><p class="role">Vice President of the United States</p></div>
+        <div class="handles">
+          <a class="handle-link" href="https://x.com/VP">@VP</a>
+          <a class="handle-link" href="https://x.com/JDVance">@JDVance</a>
+        </div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/VP"></a>
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/JDVance"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>The White House</h2><p class="role">Official White House account</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/WhiteHouse">@WhiteHouse</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/WhiteHouse"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Karoline Leavitt</h2><p class="role">White House Press Secretary</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/PressSec">@PressSec</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/PressSec"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Marco Rubio</h2><p class="role">U.S. Secretary of State</p></div>
+        <div class="handles">
+          <a class="handle-link" href="https://x.com/SecRubio">@SecRubio</a>
+          <a class="handle-link" href="https://x.com/marcorubio">@marcorubio</a>
+        </div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/SecRubio"></a>
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/marcorubio"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Pete Hegseth</h2><p class="role">U.S. Defense/War Secretary</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/PeteHegseth">@PeteHegseth</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/PeteHegseth"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Scott Bessent</h2><p class="role">U.S. Treasury Secretary</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/SecScottBessent">@SecScottBessent</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/SecScottBessent"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Tulsi Gabbard</h2><p class="role">Director of National Intelligence</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/TulsiGabbard">@TulsiGabbard</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/TulsiGabbard"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Stephen Miller</h2><p class="role">White House Deputy Chief of Staff (Policy)</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/StephenM">@StephenM</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/StephenM"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Mike Johnson</h2><p class="role">Speaker of the House</p></div>
+        <div class="handles">
+          <a class="handle-link" href="https://x.com/SpeakerJohnson">@SpeakerJohnson</a>
+          <a class="handle-link" href="https://x.com/MikeJohnson">@MikeJohnson</a>
+        </div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/SpeakerJohnson"></a>
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/MikeJohnson"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Steve Scalise</h2><p class="role">House Majority Leader</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/SteveScaliseGOP">@SteveScaliseGOP</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/SteveScaliseGOP"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Tom Emmer</h2><p class="role">House Majority Whip</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/GOPMajorityWhip">@GOPMajorityWhip</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/GOPMajorityWhip"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Hakeem Jeffries</h2><p class="role">House Democratic Leader</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/RepJeffries">@RepJeffries</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/RepJeffries"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Katherine Clark</h2><p class="role">House Democratic Whip</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/WhipKClark">@WhipKClark</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/WhipKClark"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>John Thune</h2><p class="role">Senate Majority Leader</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/LeaderJohnThune">@LeaderJohnThune</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/LeaderJohnThune"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>John Barrasso</h2><p class="role">Senate Majority Whip</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/SenJohnBarrasso">@SenJohnBarrasso</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/SenJohnBarrasso"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Chuck Schumer</h2><p class="role">Senate Democratic Leader</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/SenSchumer">@SenSchumer</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/SenSchumer"></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div class="who"><h2>Dick Durbin</h2><p class="role">Senate Democratic Whip</p></div>
+        <div class="handles"><a class="handle-link" href="https://x.com/SenatorDurbin">@SenatorDurbin</a></div>
+      </div>
+      <div class="feed-container">
+        <a class="twitter-timeline" data-theme="dark" data-chrome="noheader nofooter noborders transparent" href="https://x.com/SenatorDurbin"></a>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+  window.twttr = (function(d, s, id) {
+    var js, fjs = d.getElementsByTagName(s)[0],
+      t = window.twttr || {};
+    if (d.getElementById(id)) return t;
+    js = d.createElement(s);
+    js.id = id;
+    js.src = "https://platform.twitter.com/widgets.js";
+    fjs.parentNode.insertBefore(js, fjs);
+    t._e = [];
+    t.ready = function(f) {
+      t._e.push(f);
+    };
+    return t;
+  }(document, "script", "twitter-wjs"));
+
+  // This ensures the widgets are processed after the local file has finished loading
+  window.onload = function() {
+    if (window.twttr && window.twttr.widgets) {
+      window.twttr.widgets.load();
+    }
+  };
+</script>
+
+</body>
+</html>
